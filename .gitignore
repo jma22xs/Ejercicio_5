@@ -1,0 +1,7 @@
+# Ignorar archivos .log
+*.log
+
+# Ignorar entorno virtual
+venv/
+env/
+__pycache__/
